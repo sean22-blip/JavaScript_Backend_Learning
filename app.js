@@ -4,8 +4,8 @@
 //starting the server
 const express = require('express');
 const app = express();
+//initliazing express
 const port = 3000;
-
 app.get('/', (req, res) => {
 res.send("Hello world from express!")
 });

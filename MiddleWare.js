@@ -6,7 +6,7 @@ const port = 3000;
 app.use(express.json());
 
 // Middleware to parse URL-encoded request bodies
-app.use(expres s.urlencoded({ extended: true }));
+app.use(express.urlencoded({ extended: true }));
 
 // Middleware to serve static files from a directory
 app.use(express.static('public'));
